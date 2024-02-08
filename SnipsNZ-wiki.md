@@ -7,4 +7,5 @@
 [Give remote access to Snips](https://sunline.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest)
 
 
-![snipsbanner](https://github.com/SnipsNZ/snips.nz/assets/159492114/b5544c27-a658-414c-9e9b-fec31b0d6bfa)
+
+![snips](https://github.com/SnipsNZ/snips.nz/assets/159492114/3a7a5224-40e5-4001-b375-bb8b03c9884c)
